@@ -21,7 +21,7 @@ const library = categories.flatMap(({type, path, file}) =>
 // Launch issue order. Insert newly published stories at the top.
 const order = ['first-customer','first-1000','fridays','weekend','boring','one-bill','costs','calendar','second-stream','raise']
 export const stories = order.map(slug => library.find(item => item.slug===slug))
-if (stories.includes(undefined) || new Set(stories).size!==library.length) {
+if (stories.includes(undefined) || stories.length!==library.length || new Set(stories).size!==library.length) {
   throw new Error('Every story must have a unique slug with a corresponding entry in the issue order.')
 }
 export const latestEpisode = stories.find(x=>x.type==='podcast')

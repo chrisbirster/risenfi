@@ -6,7 +6,7 @@ import {resolve, extname} from 'node:path'
 const port=Number(process.env.PORT||4173)
 const root=resolve('dist')
 const build=()=>execFileSync(process.execPath,['src/build.mjs'], {
-  stdio:'inherit',env:{...process.env,SITE_URL:'http://localhost:'+port}
+  stdio:'inherit',env:{...process.env,SITE_URL:'http://127.0.0.1:'+port}
 })
 build()
 let timer
