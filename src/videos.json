@@ -1,0 +1,36 @@
+[
+  {
+    "slug": "fridays",
+    "title": "What would it cost to buy back Fridays?",
+    "description": "Jo wants a four-day week. Could eight tutoring sessions a month put Fridays back on her calendar?",
+    "duration": "0:40",
+    "topic": "Time freedom",
+    "transcript": [
+      "[Music starts.] Want your Fridays back? Here’s what it might cost.",
+      "Meet Jo. She takes home $3,400 a month. [The example calendar shows Jo working Monday through Friday.]",
+      "Four days a week? Same benefits. $2,800 a month. [Friday is crossed out.]",
+      "That’s a gap of $600 a month. [$3,400 − $2,800 = $600.]",
+      "Say she clears fifty bucks a lesson. Eight lessons bring in $400. [The example uses tutoring income after expenses and taxes.]",
+      "That’s two thirds covered. Two hundred dollars to go.",
+      "Four more sessions. Would you trade twelve evenings for Fridays?",
+      "Try it on paper. Check your pay, your benefits, and your calendar. [Get a take-home estimate and put every extra hour on your calendar.]"
+    ]
+  },
+  {
+    "slug": "costs",
+    "title": "The $500 side hustle that pays $8 an hour",
+    "description": "A custom tote order looks great on an invoice. Then the customer asks to see the logo in six more colors.",
+    "duration": "0:40",
+    "topic": "Side income",
+    "transcript": [
+      "[Music starts.] Five hundred dollars, at eight bucks an hour? Where did the money go?",
+      "Imagine selling ten totes for $50 each. That’s $500. [The example shows hand-printed bags.]",
+      "After bags, supplies, and shipping, you’ve got $240. [Blank bags cost $140, supplies cost $80, and shipping costs $40. The remainder is before tax.]",
+      "Fifteen hours printing and packing. Sixteen dollars an hour, right?",
+      "What about messages? Design changes? Picking up supplies? [The time log shows five hours answering customers, six hours revising the design, and four hours picking up supplies.]",
+      "That’s thirty hours in all. Eight dollars an hour before tax. [$240 ÷ 30 = $8.]",
+      "Save five hours on revisions? You’re up to $9.60 an hour. [At the same costs, $240 ÷ 25 = $9.60 before tax.]",
+      "Next time, track every hour. From the first message to the post office."
+    ]
+  }
+]
